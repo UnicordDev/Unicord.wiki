@@ -1,0 +1,3 @@
+Localising Unicord *should* be relatively straight forward. Make a duplicate of the `/Resources/en-GB` folder, and change its name to the language's ISO code, say, `ga-IE`, `fr-FR` or `fr-CA`. Then, go through each string and translate it to the language you wish to use Unicord in!
+
+That said, I'm well aware translation is not an easy thing to do by any means, so, if any issues arise, ping me or DM me on Discord @WamWooWam#6402, and I'll take a look.
