@@ -11,7 +11,7 @@
 | `contract_checks`   | A set of [Api Contracts](https://docs.microsoft.com/en-us/uwp/api/windows.foundation.metadata.apiinformation.isapicontractpresent) and versions to check before installing the theme |    ❌    |
 
 ### Api Contracts
-If you need to use certain features only available in specific versions of windows 10, you can check for specific API Contracts like this:
+If you need to use certain features only available in specific versions of Windows 10, you can check for specific API Contracts like this:
 ```json
 "contract_checks": {
     "Windows.Foundation.UniversalApiContract": 7
